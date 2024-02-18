@@ -29,7 +29,7 @@ In that case go to Material settings and switch the Blend Mode to *Alpha Hashed*
 
 
 
-And in case you model is just so dark that you can't see anything on it, you can go to the Shading tab and unplug the Base Color link, leaving only the Normal Map
+And in case your model is just so dark that you can't see anything on it, you can go to the Shading tab and unplug the Base Color link, leaving only the Normal Map
 ![RemoveDiffuse](https://github.com/rgd87/XIVGuide/assets/343331/e1f2c60f-e170-4429-aafe-469067bb4fa2)
 
 

@@ -37,7 +37,7 @@ And a fix for that is a simple merge. Select All (Hotkey: A) and Merge By Distan
 
 But don't do that just yet because...
 
-### 2. Backfaces
+### 2. Backfaces and Face Normals
 Polygons oftentimes not only split by also overlapping with their backface, usually on belts, ribbons etc. To visualize that go to Viewport Overlays settings and temporarily enable **Face Orientations** checkbox  
 ![FaceOrientations](https://github.com/rgd87/XIVGuide/assets/343331/a20e28ec-b2ed-43ea-acd8-44e88ed549ee)
 

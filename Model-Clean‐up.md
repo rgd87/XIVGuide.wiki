@@ -47,4 +47,4 @@ TLDR what to do:
 ![FixSmoothing](https://github.com/rgd87/XIVGuide/assets/343331/be98c125-5f29-4b82-be96-debce8704b65)
 2. Change Auto Smooth Degree to 120
 3. Select Edges you want to harden and press Edge > Mark Sharp (Hotkey: Ctrl+E). (Another step where having backup of the original will be useful)
-![FixSmoothingProgress](https://github.com/rgd87/XIVGuide/assets/343331/64a4e37e-286c-4733-93b3-1493c324a665)
+![FixSmoothProgress](https://github.com/rgd87/XIVGuide/assets/343331/123bbe1e-4f48-44e8-8785-b6d13cdd4783)

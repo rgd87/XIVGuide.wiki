@@ -58,7 +58,7 @@ I don't know how it works exactly, but things that are vertex painted yellow wil
 
 So make a mental of where your double-sided overlapping faces were, or better yet keep a backup of the original mesh to check back.  
 And now that you know about backfaces you see why if you'll just merge everything without a little prep you risk ending up with randomly facing polygons, some of them could be painted yellow, some not.  
-So what I recommend doing is removing backfaces while you're editing the model and restoring them when you're done. Restoring them is very simple, just select forward polygons, duplicate (Shift+D) and Flip (Alt+N>Flip).
+So what I recommend doing is removing backfaces while you're editing the model and restoring them when you're done. Restoring them is very simple, just select forward polygons, duplicate (Shift+D) and Flip (Alt+N>Flip).  
 Or you could just fix any merge issues (flip stray polys, paint everything back to white)
 
 Ok, now that we dealt with backfaces we can finally **MERGE**

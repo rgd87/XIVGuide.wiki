@@ -19,4 +19,4 @@ Let's say we want to port street jacket to Bibo. How to replace default body wit
 
 7. Now we just need to hook these body parts to the Street Jacket armature. Select them one by one and go to modifiers tab > Armature Modifier > Object, set it to `n_root` object of Street Jacket.  
 ![ArmatureRedirection](https://github.com/rgd87/XIVGuide/assets/343331/7bf92b58-334e-4bba-9423-f6574dcc3735)
-8. Done
+8. Done. Now we need to tweak the Jacket to cover our new body and redo the weights but that's for another chapter.

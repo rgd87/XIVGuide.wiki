@@ -12,7 +12,7 @@ And you should see something like this
 Expand the `c0201e6059_dwn` object and the `n_root` object and you'll see the mesh objects that constitute item model.  
 Note the `Part X.Y` naming convention, where `X` is a mesh group number, and `Y` is index of its subparts.  
 it is important to stick to it, that's how TexTools will know what goes where when we'll import the model back into the game.  
-The game allows to assign a single game material (a set of texture and colors) to each mesh group, and there can only be up to 4 mesh groups. The amount of objects within each group isn't limited.
+The game allows to assign a single game material (a set of texture and colors) to each mesh group, and there can only be up to 4 mesh groups. The amount of objects within each group isn't limited.  
 In the example above, Mesh Group 0 would use default skin material and Group 1 - shorts material.
 
 

@@ -44,7 +44,7 @@ Polygons oftentimes not only split by also overlapping with their backface, usua
 > A face normal is a theoretical line, perpendicular to the surface of a polygon. In 3D graphics normals are used to determine the orientation of a polygon face. Game engine then can opt not to draw backfaces, it's called backface culling.
 
 You'll see all polygons change their colors into blue/red/purple-or-pink.  
-**Blue** - Forward facing polygons (relative the camera)  
+**Blue** - Forward facing polygons (relative to the camera)  
 **Red** - Backface  
 **Purple/Pink** - Overlapping polygons, one forward and one backward facing.  
 To flip a polygon, select it and press Alt+N > Flip or (Mesh > Normals > Flip)

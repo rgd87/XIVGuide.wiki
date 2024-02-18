@@ -23,7 +23,7 @@ You'll see all polygons change their colors into blue/red/purple-or-pink.
 **Purple/Pink** - Overlapping polygons, one forward and one backward facing.  
 To flip a polygon, select it and press Alt+N > Flip or (Mesh > Normals > Flip)
 
-Ok why do they even exist? For the record, it's possible to just turn on rendering faces from both sides in material settings in XIV, but game models typically use these actual overlapping flipped faces instead to paint the underside with a darker color and to have manual control over it I assume.  
+Ok why do they even exist? For the record, it's possible to just turn on rendering faces from both sides in material settings in XIV, but game models use these actual overlapping flipped faces instead to paint the underside with a darker color and to have manual control over it, backface culling is a good optimization.  
 So how do they paint it a darker color? Let's see, turn off Face orientations and switch Blender to Vertex Paint mode.  
 ![VertexPaint](https://github.com/rgd87/XIVGuide/assets/343331/0661befb-ff44-48cb-a4f2-423cfd9dc867)  
 _Pic. Backfaces are painted yellow_  
@@ -61,3 +61,11 @@ And when that's the case then blender sticks to using that data instead of auto-
 At least that's a way of dealing with it for gear.  
 When it comes to body parts it'll be very important to retain those original vertex normals at the seams or sharp transition between parts will be noticeable in-game.  
 ![VisibleSeam](https://github.com/rgd87/XIVGuide/assets/343331/aac91e78-7c1b-4cec-be08-d6730bee1a07)
+
+### 4. Quadrangulation (Optional)
+In 3D there two types of polygons used mainly, quads and tris. Quads are preferred because they're easier to work with, deform better and can be predictably subdivided.  
+Our models imported from the game are in triangles, and even for our purposes sometimes it's advantageous if the model is in quads for a couple of reason.
+1. It's just easier to add edge loops in places where you need more geometry.
+2. If you're going to use Smooth brush in sculpting mode it tends to relax the mesh, and quad mesh better retains original edge flow.  
+![QuadsVSTris](https://github.com/rgd87/XIVGuide/assets/343331/6fb54813-8639-4ed4-969f-f25a77a392e4)
+

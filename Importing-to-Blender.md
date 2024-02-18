@@ -69,9 +69,9 @@ So you finally merged and now there's a bunch of shading issues on the model.
 ![ShadingIssues](https://github.com/rgd87/XIVGuide/assets/343331/200f2e8b-22a4-4bc5-8bab-7515804f1f33)
 
 TLDR what to do:
-1. Clear Custom Split Normals Data
-2. Change Auto Smooth Degree to 120
+1. Clear Custom Split Normals Data  
 ![FixSmoothing](https://github.com/rgd87/XIVGuide/assets/343331/be98c125-5f29-4b82-be96-debce8704b65)
+2. Change Auto Smooth Degree to 120
 3. Select Edges you want to harden and press Edge > Mark Sharp (Hotkey: Ctrl+E).
 ![FixSmoothingProgress](https://github.com/rgd87/XIVGuide/assets/343331/64a4e37e-286c-4733-93b3-1493c324a665)
 

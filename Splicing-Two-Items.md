@@ -21,6 +21,6 @@ Let's say we want to port street jacket to Bibo. How to replace default body wit
 ![ArmatureRedirection](https://github.com/rgd87/XIVGuide/assets/343331/7bf92b58-334e-4bba-9423-f6574dcc3735)
 8. Done.  
 There's still a lot of work ahead, but already you can try importing this back into the game and it will work, even if with horrible clipping all over.
-Just don't forget to assign a bibo material _**mt_c0201b0001_bibo.mtrl**_ for our new bibo body
+Just don't forget to assign a bibo material _**mt_c0201b0001_bibo.mtrl**_ for our new bibo body mesh group 0
 
 Now we need to tweak the Jacket to cover our new body and redo the weights but that's for another chapter.

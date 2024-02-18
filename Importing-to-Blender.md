@@ -1,8 +1,20 @@
+### Importing FBX
 
 Open up Blender
 
-Select *File > Import > FBX*, point it to the file you exported from TexTools.
+Select *File > Import > FBX*, point it to the file you exported from TexTools.  
 It's location is `Documents/TexTools/Saved/<BodySlot>/<ItemName>/c0201eXXXX_<slotname>.fbx`
+
+### Project Structure
+
+And you should see something like this
+![image](https://github.com/rgd87/XIVGuide/assets/343331/4e10b168-6631-497d-80bf-737848fb164c)  
+Expand the `c0201e6059_dwn` object and the `n_root` object and you'll see the mesh objects that constitute item model.  
+Note the `Part X.Y` naming convention, where `X` is a mesh group number, and `Y` is index of its subparts.  
+it is important to stick to it, that's how TexTools will know what goes where when we'll import the model back into the game.  
+The game allows to assign a separate material to each mesh group, and there can only be up to 4 mesh groups. The amount of objects within each group isn't limited.
+
+
 
 ### Properly displaying the model
 To start, enable Viewport Shading to show textures  

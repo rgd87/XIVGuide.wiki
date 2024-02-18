@@ -29,7 +29,7 @@ In that case go to Material settings and switch the Blend Mode to *Alpha Hashed*
 
 
 And in case you model is just so dark that you can't see anything on it, you can go to the Shading tab and unplug the Base Color link, leaving only the Normal Map
-![RemoveBaseColor](https://github.com/rgd87/XIVGuide/assets/343331/4c922da0-f346-417f-83a5-35b0a1c64dff)
+![RemoveDiffuse](https://github.com/rgd87/XIVGuide/assets/343331/e1f2c60f-e170-4429-aafe-469067bb4fa2)
 
 
 Also understand that these .png textures are just what TexTools generated for convenience of editing the model in 3D software, baking color sets down into a proper Diffuse texture, separate opacity texture and so on.

@@ -69,3 +69,10 @@ Our models imported from the game are in triangles, and even for our purposes so
 2. If you're going to use Smooth brush in sculpting mode it tends to relax the mesh, and quad mesh better retains original edge flow.  
 ![QuadsVSTris](https://github.com/rgd87/XIVGuide/assets/343331/6fb54813-8639-4ed4-969f-f25a77a392e4)
 
+So how to restore a model to quads?  
+Unfortunately there only the bad way and the painful way.  
+**Painful way:** Manually select the diagonal edges on the obvious ex-quads and press `Del` and Dissolve Edge  
+![DissolveEdge](https://github.com/rgd87/XIVGuide/assets/343331/7eadf7ec-29ad-4430-b2a5-7df11aec1a92)
+
+**Bad way:** Select a bunch of faces and run Face > Tris to Quads (Hotkey: `Alt+J`).  
+Be careful tho, this method can do more harm than good by ruining the edge flow when it guesses incorrectly.

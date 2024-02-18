@@ -15,7 +15,6 @@ it is important to stick to it, that's how TexTools will know what goes where wh
 The game allows to assign a single game material (a set of texture and colors) to each mesh group, and there can only be up to 4 mesh groups. The amount of objects within each group isn't limited.
 
 
-
 ### Properly displaying the model
 To start, enable Viewport Shading to show textures  
 ![ViewportShading](https://github.com/rgd87/XIVGuide/assets/343331/0f9b4daa-7d81-4aee-b63c-135b32632987)
@@ -34,4 +33,11 @@ Also understand that these .png textures are just what TexTools generated for co
 How texturing actually works in-game is explained in the previous chapter.
 
 
+#### About Armature / Bones
+TexTools exports only part of the whole in-game skeleton, part that's used by the model.  
+In case of shorts it's only leg bones, so no feet, no upper body.  
+And similarly when you'll be getting this stuff back into the game you have to export it along with the armature object that contains all the used bones.
+95% of the time this isn't a problem, but if, for example, you're trying to put a coat on a earring item, you'll need upper body armature in your project, not earring armature.
 
+![NecklaceArmature](https://github.com/rgd87/XIVGuide/assets/343331/29904a09-9d1d-46d4-87d2-bfbffc2c23bc)  
+_Pic. Necklace armature only contains 4 spine bones_

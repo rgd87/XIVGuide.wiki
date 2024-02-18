@@ -10,6 +10,7 @@ For modding we'll need TexTools.
 ---
 In the simplest form just open TexTools, find the item you want, switch to Models tab, select the race/gender model you need and press Export to FBX
 
+![TexToolsExport](https://github.com/rgd87/XIVGuide/assets/343331/cdb15fcf-fddf-4d1e-a98d-73d70d930b77)
 
 
 

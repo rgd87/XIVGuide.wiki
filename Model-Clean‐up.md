@@ -59,5 +59,5 @@ And when that's the case then blender sticks to using that data instead of auto-
 - We then manually mark edges that should be hard
 
 At least that's a way of dealing with it for gear.  
-When it comes to body parts it'll be very important to retain those original vertex normals at the seams or they will be noticeable in-game.  
+When it comes to body parts it'll be very important to retain those original vertex normals at the seams or sharp transition between parts will be noticeable in-game.  
 ![VisibleSeam](https://github.com/rgd87/XIVGuide/assets/343331/aac91e78-7c1b-4cec-be08-d6730bee1a07)

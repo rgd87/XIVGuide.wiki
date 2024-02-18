@@ -20,9 +20,12 @@ To start, enable Viewport Shading to show textures
 ![ViewportShading](https://github.com/rgd87/XIVGuide/assets/343331/0f9b4daa-7d81-4aee-b63c-135b32632987)
 
 
-Usually when you just imported the model there could be some minor issues with how opacity is displayed.
-In that case go to Material settings and switch the Blend Mode to *Alpha Blend*  
-![AlphaBlend](https://github.com/rgd87/XIVGuide/assets/343331/1d552d17-86f3-45d2-9506-51a7f80cb457)
+Usually when you just imported the model there could be some minor issues with how opacity is displayed.  
+![Paglth'an](https://github.com/rgd87/XIVGuide/assets/343331/09731c35-1291-482f-990b-9bb3f8fc7d88)  
+
+In that case go to Material settings and switch the Blend Mode to *Alpha Hashed* or *Alpha Blend*  
+![AlphaHashed](https://github.com/rgd87/XIVGuide/assets/343331/f7d36099-9b43-4c9e-83ec-534a0e197545)
+
 
 
 And in case you model is just so dark that you can't see anything on it, you can go to the Shading tab and unplug the Base Color link, leaving only the Normal Map

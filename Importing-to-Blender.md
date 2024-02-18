@@ -64,3 +64,6 @@ Or you could just fix any merge issues (flip stray polys, paint everything back 
 Ok, now that we dealt with backfaces we can finally **MERGE**
 
 ### 3. Hard Edges and Vertex Normals
+So you merged and now there's a bunch of shading issues on the model. Why is that?
+
+![ShadingIssues](https://github.com/rgd87/XIVGuide/assets/343331/200f2e8b-22a4-4bc5-8bab-7515804f1f33)

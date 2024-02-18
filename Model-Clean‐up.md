@@ -48,3 +48,16 @@ TLDR what to do:
 2. Change Auto Smooth Degree to 120
 3. Select Edges you want to harden and press Edge > Mark Sharp (Hotkey: Ctrl+E). (Another step where having backup of the original will be useful)
 ![FixSmoothProgress](https://github.com/rgd87/XIVGuide/assets/343331/123bbe1e-4f48-44e8-8785-b6d13cdd4783)
+
+To explain what we did more in-depth, shading is based on [Vertex Normals](https://youtu.be/hkTjreiookM?t=26), they determine the visual softness or hardness between polygon faces.  
+
+- Normally they're auto-computed and kept under the hood, but when we imported the model it contained specific data about where they should point.  
+And when that's the case then blender sticks to using that data instead of auto-computing.
+- Then we messed with it by merging
+- So we delete that data, it's called Custom Split Normals Data. Blender goes back to auto-computing vertex normals.
+- We raise the auto-smoothing threshold to avoid unnecessary hard edges (I think 180deg will be default behavior in blender 4.1)
+- We then manually mark edges that should be hard
+
+At least that's a way of dealing with it for gear.  
+When it comes to body parts it'll be very important to retain those original vertex normals at the seams or they will be noticeable in-game.  
+![VisibleSeam](https://github.com/rgd87/XIVGuide/assets/343331/aac91e78-7c1b-4cec-be08-d6730bee1a07)

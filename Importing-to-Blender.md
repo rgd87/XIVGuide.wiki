@@ -1,14 +1,13 @@
 ## 2. Importing to Blender
 ---
 
-### Importing FBX
+### Project Structure
+
 
 Open up Blender
 
 Select *File > Import > FBX*, point it to the file you exported from TexTools.  
 It's location is `Documents/TexTools/Saved/<BodySlot>/<ItemName>/c0201eXXXX_<slotname>.fbx`
-
-### Project Structure
 
 And you should see something like this
 ![image](https://github.com/rgd87/XIVGuide/assets/343331/4e10b168-6631-497d-80bf-737848fb164c)  

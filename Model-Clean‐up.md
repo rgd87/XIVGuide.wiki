@@ -1,4 +1,4 @@
-### Model Clean-up
+## 4. Model Clean-up
 ----
 
 ### 1. Split Polygons

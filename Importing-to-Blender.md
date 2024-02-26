@@ -1,3 +1,6 @@
+## 2. Importing to Blender
+---
+
 ### Importing FBX
 
 Open up Blender

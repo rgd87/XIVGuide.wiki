@@ -1,3 +1,5 @@
+## 1. Exporting from TexTools
+
 
 ### TexTools vs Penumbra
 If you're relatively new to the game you may never have heard about TexTools (https://www.ffxiv-textools.net), but it was the original way of installing mods onto the game.
@@ -6,7 +8,7 @@ TexTools works with actual game client files, while Penumbra replaces them at ru
 For modding we'll need TexTools.
 
 
-## Exporting the game models
+## Extracting the game models
 ---
 In the simplest form just open TexTools, find the item you want, switch to Models tab, select the race/gender model you need and press Export to FBX
 

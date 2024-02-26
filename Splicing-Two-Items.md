@@ -1,4 +1,4 @@
-## 3.Splicing two items
+## 3. Splicing two items
 ---
 
 Let's say we want to port street jacket to Bibo. How to replace default body with bibo?

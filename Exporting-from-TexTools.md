@@ -8,7 +8,7 @@ TexTools works with actual game client files, while Penumbra replaces them at ru
 For modding we'll need TexTools.
 
 
-## Extracting the game models
+### Extracting the game models
 ---
 In the simplest form just open TexTools, find the item you want, switch to Models tab, select the race/gender model you need and press Export to FBX
 

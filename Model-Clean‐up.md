@@ -75,4 +75,16 @@ Unfortunately there only the bad way and the painful way.
 ![DissolveEdge](https://github.com/rgd87/XIVGuide/assets/343331/7eadf7ec-29ad-4430-b2a5-7df11aec1a92)
 
 **Bad way:** Select a bunch of faces and run Face > Tris to Quads (Hotkey: `Alt+J`).  
-Be careful tho, this method can do more harm than good by ruining the edge flow when it guesses incorrectly.
+Be careful though, this method can do more harm than good by ruining the edge flow when it guesses incorrectly.
+
+### 5. Increasing the polygon count (Optional)
+Vanilla models are quite low poly, and chances are you'll need more polygons to keep your round forms round.
+There're several tools to help with that:
+ - Loop Cut (Hotkey: `Ctrl+R`) - Subdividing poly loops
+ - Knife Tool (Hotkey: `Spacebar > K`) - Manually splitting polygons
+ - Edge Slide (Hotkey: `G+G`) - Sliding the edges/vertices within bounds of existing geometry without warping textures
+
+![EdgeLoop](https://github.com/rgd87/XIVGuide/assets/343331/2f848c63-7f0c-4bcd-a587-44587a2db873)
+
+
+If you didn't bother with coverting to quads you can still use _Edge > Subdivide_ to add more polygons. But note that this function doesn't smooth anything by itself

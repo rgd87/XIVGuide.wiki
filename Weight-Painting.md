@@ -9,6 +9,9 @@ Vertex Groups determine the influence each bone has over part of the mesh and ou
 
 _Side note: In XIV weights are used not only for animation, but for racial scaling as well, meaning there are predetermined matrices for every given vertex group that transform it a certain way and that's how midlander female magically becomes femroe body without requiring it's own model._
 
+![VertexGroups](https://github.com/rgd87/XIVGuide/assets/343331/4c592212-8fca-4282-ba27-182df7f5d66d)  
+_Pic. List of Object's Vertex Groups_
+
 ## Transferring Weights
 It's so precise in fact that main bulk of the work is done by just letting software project weights from body to clothes.
 To do this properly in Blender select your destination object and go to Weight Paint Mode.
@@ -32,3 +35,23 @@ And even when the slider is at 50% it's still gonna pinch from racial scaling.
 By the way, to simulate breast slider in blender scale the breast bones to  
 `X:1.08 Y:1.2 Z:1.184` for _100_  
 `X:0.922 Y:0.804 Z:0.82` for _0_  
+
+And with crotch area being so tight you may want to test how it handles the legs spreading apart.
+For that you can select the armature, go to Pose Mode, spread the legs and then return to Weight Painting Mode to fix any possible issues.  
+
+### General Tips
+1. **You don't always have to it.** With weights being such a pain, the less you have to mess with them the better.  
+For example if you're upscaling an item and it doesn't have any visible skin elements (pants etc.), it's best to just leave the vanilla weights alone.
+2. **Clothing bones** usually control stuff like shoulder pads and they aren't skin tight. It's better to cut these parts out of your objects before transferring to preserve the stock weights. You can later join them back together.
+3. **Custom Gradient** in blender settings.  
+You change how weights are displayed and a useful trick is setting a custom gradient in _Edit > Preferences > Editing > Weight Paint_  
+![WeightCustomGradient](https://github.com/rgd87/XIVGuide/assets/343331/35f385f5-c096-4bd6-8a52-258cc72aede9)  
+With this scheme:  
+`Pos 0.000` - It's own discernable color when the value is 0  
+`Pos 0.001` - Start of the gradient, e.g. Black  
+`Pos 0.999` - End of the gradient, e.g. White  
+`Pos 1.000` - Again a separte color when the influence is at 100%, e.g. Red  
+Another official way of doing it is by setting Zero Weights to Active, but I like gradient method more
+4. **Weight Contours**, turn them on to better see the falloff patterns.  
+![WeightContours](https://github.com/rgd87/XIVGuide/assets/343331/5d80bb3e-0fed-481b-8366-d2179a2f6e5d)
+

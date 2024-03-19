@@ -8,3 +8,5 @@ Current Chapters:
 4) [Model Clean-up](https://github.com/rgd87/XIVGuide/wiki/Model-Clean%E2%80%90up)
 5) [Refitting](https://github.com/rgd87/XIVGuide/wiki/Refitting)
 6) [Getting rid of clipping](https://github.com/rgd87/XIVGuide/wiki/Weight-Painting)
+7) [Splitting into Parts](https://github.com/rgd87/XIVGuide/wiki/Splitting-into-Parts)
+7) [Shape Keys](https://github.com/rgd87/XIVGuide/wiki/Shape-Keys)

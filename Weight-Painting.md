@@ -29,4 +29,6 @@ Use either Blur **Brush** or **Smudge** with low strength. Breast bones are call
 ![BlurringInfluence](https://github.com/rgd87/XIVGuide/assets/343331/a4596515-da54-4f09-87be-f4594f2883db)  
 You wanna do it because what breast slider does in-game is it scales the breast bones up and that leads to pinching in that area.  
 And even when the slider is at 50% it's still gonna pinch from racial scaling.  
-By the way, to simulate breast slider in blender scale the breast bones to `X:1.08 Y:1.2 Z:1.184` for _100_ and `X:0.922 Y:0.804 Z:0.82` for _0_  
+By the way, to simulate breast slider in blender scale the breast bones to  
+`X:1.08 Y:1.2 Z:1.184` for _100_  
+`X:0.922 Y:0.804 Z:0.82` for _0_  

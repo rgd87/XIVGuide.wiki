@@ -23,6 +23,6 @@ And if your mod didn't have any Shape Keys along with Modifiers _**you should be
 ### However if it did it's not that simple, unfortunately.  
 Because Blender is too dumb to apply modifiers to objects with shape keys.  
 
-<Reserved>
+\<Reserved\>
 
 Another weird issue is that TexTools tries to apply all the non-special shape keys on import and I think does a bad job at it, keeping normals from basis when it does. I'm not entirely sure, but if you can help it apply what you need while in Blender.

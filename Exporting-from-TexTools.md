@@ -1,6 +1,11 @@
 ## 1. Exporting from TexTools
 ---
 
+## About the Guide
+Obviously, you'll benefit from general Blender knowledge, but it's not exactly required, I briefly touch on the things as they relate to modding.  
+As long as you know how to navigate, maybe did several parts of the donut tutorial you should be good.  
+Written by d87, [(Discord)](https://discord.gg/uhWBCMGqJk)
+
 ### TexTools vs Penumbra
 If you're relatively new to the game you may never have heard about TexTools (https://www.ffxiv-textools.net), but it was the original way of installing mods onto the game.
 TexTools works with actual game client files, while Penumbra replaces them at runtime without ever touching those original client files.

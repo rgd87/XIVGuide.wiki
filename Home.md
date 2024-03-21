@@ -11,3 +11,9 @@ Current Chapters:
 7) [Splitting into Parts](https://github.com/rgd87/XIVGuide/wiki/Splitting-into-Parts)
 8) [Shape Keys](https://github.com/rgd87/XIVGuide/wiki/Shape-Keys)
 9) [Exporting from Blender](https://github.com/rgd87/XIVGuide/wiki/Exporting-from-Blender)
+
+
+## About the Guide
+Obviously, you'll benefit from general Blender knowledge, but it's not exactly required, I briefly touch on the things as they relate to modding.  
+As long as you know how to navigate, maybe did several parts of the donut tutorial you should be good.  
+Written by d87, [(Discord)](https://discord.gg/uhWBCMGqJk)

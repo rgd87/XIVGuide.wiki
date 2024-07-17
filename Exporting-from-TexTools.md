@@ -134,7 +134,7 @@ Insane mod filesizes also happen because people don't use compression.
 3. MipMaps([?](https://en.wikipedia.org/wiki/Mipmap)), you really need them if you want to avoid horrible aliased look.  
 ![image](https://github.com/rgd87/XIVGuide/assets/343331/e4b4075c-6cb5-4123-ae6b-9e49484d9058)
 
-_DT Note: Game now supports BC7 compression, use it_
+_Dawntrail Note: Game now supports BC7 compression, use it, **BC7 8bpp Fine (Linear, DX11+)**_
 
 DDS Plug-in for Photoshop: https://gametechdev.github.io/Intel-Texture-Works-Plugin/
 

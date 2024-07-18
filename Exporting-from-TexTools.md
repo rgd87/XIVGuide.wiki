@@ -84,13 +84,15 @@ So If you can't find textures on the hair mesh for your race you'll most likely 
 ### About Textures
 XIV uses several sets of texture types for different things like hair, skin and gear.  
 All of them are described in TexTools reference doc, see Shader Reference Table
-https://docs.google.com/spreadsheets/d/1kIKvVsW3fOnVeTi9iZlBDqJo6GWVn6K6BCUIRldEjhw/edit#gid=2112506802
+https://docs.google.com/spreadsheets/d/1kIKvVsW3fOnVeTi9iZlBDqJo6GWVn6K6BCUIRldEjhw/edit?gid=1406279597
 
 But briefly, if you're new to 3D, the main two textures types you need to worry about are Normal and Diffuse.  
 **Diffuse** is a base color texture. For body it's where you tattoos go, the color of your lips and skin.  
 In the game diffuse body color then gets additionally shifted by your char's skin tone.  
 **Normal Maps** - https://youtu.be/r0vwaqVF_V8
 
+
+⚠️WARNING⚠️ This is outdated, that's how it was in Endwalker. In Dawntrail colorsetting is done differently
 On gear instead of Diffuse, you'll also find mysterious "Multi" textures. But as you can see from the reference, they're literally multiple grayscale maps packed into R/G/B/A channels of an image.  
 For gear it's usually just this:  
 

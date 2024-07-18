@@ -92,7 +92,8 @@ In the game diffuse body color then gets additionally shifted by your char's ski
 **Normal Maps** - https://youtu.be/r0vwaqVF_V8
 
 
-⚠️WARNING⚠️ This is outdated, that's how it was in Endwalker. In Dawntrail colorsetting is done differently
+### ⚠️WARNING⚠️ This is outdated, that's how it was in Endwalker. In Dawntrail colorsetting is done differently.  
+
 On gear instead of Diffuse, you'll also find mysterious "Multi" textures. But as you can see from the reference, they're literally multiple grayscale maps packed into R/G/B/A channels of an image.  
 For gear it's usually just this:  
 

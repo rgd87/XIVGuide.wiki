@@ -28,7 +28,12 @@ So how do they paint it a darker color? Let's see, turn off Face orientations an
 ![VertexPaint](https://github.com/rgd87/XIVGuide/assets/343331/0661befb-ff44-48cb-a4f2-423cfd9dc867)  
 _Pic. Backfaces are painted yellow_  
 
-I don't know how it works exactly, but things that are vertex painted yellow will appear darker in-game.  
+Things that are vertex painted yellow will appear darker in-game.  
+Why? I'm not 100% on this but VertexColor1 translates to  
+R - AO Multiplier  
+G - Roughness/Gloss multiplier
+B - Specular Multiplier
+So when it's yellow the mask is #FFFF00, making specular intensity black or zero
 
 So make a mental note of where your double-sided overlapping faces were, or better yet keep a backup of the original mesh to check back.  
 And now that you know about backfaces you see why if you'll just merge everything without a little prep you risk ending up with randomly facing polygons, some of them could be painted yellow, some not.  

@@ -26,3 +26,19 @@ Because Blender is too dumb to apply modifiers to objects with shape keys.
 \<Reserved\>
 
 Another weird issue is that TexTools tries to apply all the non-special shape keys on import and I think does a bad job at it, keeping normals from basis when it does. I'm not entirely sure, but if you can help it apply what you need while in Blender.
+
+
+
+
+### Common import warnings
+
+`[WARN] Group: 3 Part: 0 :: 391 Vertices had major corrections made to their weight data.`  
+Harmless, means model weights aren't normalized (sum of influences of certain vertices exceeds 1), gets fixed by TexTools I think.
+
+`[WARN] Warning: Mesh: XXX Part 0.0 - Does not have a valid skin element.  This will cause animation issues if this is intended to be an animated mesh.`  
+Object doesn't have correct skeleton assigned to it in the Armature modifier
+
+`[WARN] Critical Error: FBX is not fully triangulated.  Please export from your 3D modeling program with Triangulate option enabled.`  
+As it says, all models gotta be triangulated.
+
+

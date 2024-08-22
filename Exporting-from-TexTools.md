@@ -3,10 +3,12 @@
 
 ### TexTools vs Penumbra
 If you're relatively new to the game you may never have heard about TexTools (https://www.ffxiv-textools.net), but it was the original way of installing mods onto the game.
-TexTools works with actual game client files, while Penumbra replaces them at runtime without ever touching those original client files.
 
 For modding we'll need TexTools.
 
+#### Textools & Penumbra interoperability
+Originally TexTools modified the game files, but since Dawntrail it's possible to use a penumbra mod as a container for TexTools changes.
+You can skip this for now, but it is important if you'll be doing any actual modding, so here's [how to set it up](https://www.youtube.com/watch?v=9nr_PvEJAp0)
 
 ### Extracting the game models
 

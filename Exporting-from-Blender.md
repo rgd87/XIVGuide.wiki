@@ -20,7 +20,7 @@ Also check the _Apply Modifiers_ and _Triangulate Faces_ boxes.
 
 And if your mod didn't have any Shape Keys along with Modifiers _**you should be good to go.**_  
 
-### However if it did it's not that simple, unfortunately.  
+### However, if it did, it's not that simple unfortunately.  
 Because Blender is too dumb to apply modifiers to objects with shape keys.  
 
 \<Reserved\>

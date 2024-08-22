@@ -10,9 +10,9 @@ For modding we'll need TexTools.
 
 ### Extracting the game models
 
-In the simplest form just open TexTools, find the item you want, switch to Models tab, select the race/gender model you need and press Export to FBX
+In the simplest form just open TexTools, find the item you want, select the race/gender model you need, press the leftmost eye button to view it and then _Save as > FBX_
 
-![TexToolsExport](https://github.com/rgd87/XIVGuide/assets/343331/cdb15fcf-fddf-4d1e-a98d-73d70d930b77)
+![TexToolsExport](https://github.com/user-attachments/assets/10bb58b6-c40d-445f-b06a-c208e8c9d259)
 
 
 

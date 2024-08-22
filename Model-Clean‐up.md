@@ -21,6 +21,7 @@ You'll see all polygons change their colors into blue/red/purple-or-pink.
 **Blue** - Forward facing polygons (relative to the camera)  
 **Red** - Backface  
 **Purple/Pink** - Overlapping polygons, one forward and one backward facing.  
+Unfortunately, in Blender 4.2+ overlapping polygons no long shown as purple, it was unintentional behaviour.
 To flip a polygon, select it and press Alt+N > Flip or (Mesh > Normals > Flip)
 
 Ok why do they even exist? For the record, it's possible to just turn on rendering faces from both sides in material settings in XIV, but game models use these actual overlapping flipped faces instead to paint the underside with a darker color and to have manual control over it, backface culling is a good optimization.  

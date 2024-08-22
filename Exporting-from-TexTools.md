@@ -52,7 +52,7 @@ Here's the full tree:
 
 What that results in is that we have 4 families of bodies:
 
-Females: MidlanderF -> MiqoF, AuRaF, ElezenF, VieraF, RoeF, HighlanderF  
+Females: MidlanderF -> MiqoF, AuRaF, ElezenF, VieraF, RoeF, HighlanderF, HrothgarF  
 Males: MidlanderM -> MiqoM, AuRaF, ElezenF, VieraM  
 Huge Males: RoeM -> HrothM   
 And Lalas  
@@ -73,12 +73,13 @@ Hyur Midlander Female -> Hyur Midlander Female, Miqo'te Female, Elezen Female
 Hyur Highlander Female -> Hyur Highlander Female, Roegadyn Female  
 Au Ra Female (Raen, Body 0001) -> Au Ra Female (Raen)   
 Au Ra Female (Xaela, Body 0101) -> Au Ra Female (Xaela)   
+Hrothgar Female -> Hrothgar Female  
 Viera Female -> Viera Female  
 
 So if you want to edit Roegadyn Female's body textures, you should actually edit Highlander textures and so on.
 
 ### Hair
-For each race the hair models are unique, their textures though are most often shared.
+For each race the hair models are unique, their textures though are most often shared, on shared hairstyles.
 So If you can't find textures on the hair mesh for your race you'll most likely find them on Midlanders.
 
 ### About Textures
@@ -92,28 +93,23 @@ In the game diffuse body color then gets additionally shifted by your char's ski
 **Normal Maps** - https://youtu.be/r0vwaqVF_V8
 
 
-### ⚠️WARNING⚠️ This is outdated, that's how it was in Endwalker. In Dawntrail colorsetting is done differently.  
+### Dawntrail ColorSetting
 
-On gear instead of Diffuse, you'll also find mysterious "Multi" textures. But as you can see from the reference, they're literally multiple grayscale maps packed into R/G/B/A channels of an image.  
-For gear it's usually just this:  
+On gear instead of Diffuse, you'll also find mysterious "Mask" and "ID" textures. But as you can see from the reference, they're literally multiple grayscale maps packed into R/G/B/A channels of an image.  
+For gear _mask is usually just this:  
 
-R - Ambient Occlusion  
-G - Specular Intensity Multiplier  
-B - Gloss Multiplier  
+R - Specular Intensity Multiplier  
+G - Roughness  
+B - Ambient Occlusion  
 
 Ok, but what's in charge of color on gear then?
-**ColorSets** on materials, probably another PS3 invention, it's a table of 16 possible *Paints* that can be applied to an item.
-![ColorSets](https://github.com/rgd87/XIVGuide/assets/343331/6f830c96-80a7-408d-9e06-0787b1e6f85e)
+**ColorSets** on materials is a table of 16 possible *Paints* that can be applied to an item.
+![ColorSets](https://github.com/user-attachments/assets/3e31a2bb-4ea6-459f-9880-5bdeb4b8f5a8)  
 They also control what gets dyed and how. Dyes in game basically override some of these rows recoloring the gear.
 
 How the game knows which area is what then?  
-Again, as you can see in the reference XIV normal maps are a bit special and multifunctional, they have additional Alpha channel.  
-R - Normal Map R  
-G - Normal Map G  
-B - Opacity  
-A - ColorSets  
-So in the Alpha channel on the normal map you'll see areas painted with different shades of grey.
-And that's how the game knows.
+From that *_id* or Index map. In the R channel on the index map you'll see areas painted with different shades of grey.
+That's how the game designates the areas that will be associate with certain row
 ```
 #000000 = Row 1
 #AAAAAA = Row 2
@@ -121,24 +117,28 @@ And that's how the game knows.
 #EEEEEE = Row 15
 #FFFFFF = Row 16
 ```
-![PummelerVestAlpha](https://github.com/rgd87/XIVGuide/assets/343331/08d4d0dc-9e8a-4460-8ca8-e82a5518f94a)  
-_(Pic. Alpha channel of an item)_
+![PummelersVestID_R](https://github.com/user-attachments/assets/0183185c-fab3-4c8b-96f2-53228d9f8228)
+_(Pic. R channel of an Index Map)_
 
-Note that values between rows are interpolated, so with a color of \#F5F5F5 you'll get something midway between row 15 and 16.  
-But that's not always possible and in those cases the transition between rows has to be sharp, that is the reason why a lot of gear in the game is painted with jaggies.  
-![Jaggies](https://github.com/rgd87/XIVGuide/assets/343331/2c88dbaf-7d35-425b-8268-e306d75bca82)
+You probably noticed that each numeric row contains a pair of colors, A & B. These color pairs are blended between each other, and what controls the amount of blending done is Index map's G channel. As the color value increases from black to white it gets closer to B color and farther from A
+![image](https://github.com/user-attachments/assets/b5a1e3ad-6a0f-46bb-adf6-9a70aeb4fa9b)  
+_(Pic. G channel of an Index Map)_
 
 
 
 ### Why DDS is good and PNG is bad
-1. Alpha channel, as previously demonstrated retaining that explicit Alpha channel in the normal maps is very important for editing.  
-2. Compression, DDS format itself supports it, but when you import a PNG into TexTools it converts the image to an uncompressed DDS it seems. And game's *.tex* format is probably some kind of wrapper around DDS. But in short, when you import compressed DDS, textures are actually taking less space.  
-Insane mod filesizes also happen because people don't use compression.  
-3. MipMaps([?](https://en.wikipedia.org/wiki/Mipmap)), you really need them if you want to avoid horrible aliased look.  
-![image](https://github.com/rgd87/XIVGuide/assets/343331/e4b4075c-6cb5-4123-ae6b-9e49484d9058)
-
-_Dawntrail Note: Game now supports BC7 compression, use it, **BC7 8bpp Fine (Linear, DX11+)**_
+1. Alpha channel, retaining that explicit Alpha channel in the normal maps is very important for editing, it's not always used for opacity. At least use TGA   
+2. Compression, DDS format supports [Block Compression](https://learn.microsoft.com/en-us/windows/win32/direct3d11/texture-block-compression-in-direct3d-11) and it is _**lossy**_.  
+The game's *.tex* format is probably some kind of wrapper around DDS.  
+But in short, when you import compressed DDS, textures are actually taking less space.  
+Insane mod filesizes happen because people don't use compression.  
+3. MipMaps([?](https://en.wikipedia.org/wiki/Mipmap)), another feature of DDS and you really need them if you want to avoid horrible aliased look.  
+![image](https://github.com/user-attachments/assets/bc385d92-377c-4f23-b306-9873de9e0e59)  
+_Note: Since Dawntrail you can use **BC7 8bpp Fine (Linear, DX11+)**_
 
 DDS Plug-in for Photoshop: https://gametechdev.github.io/Intel-Texture-Works-Plugin/
 
 
+
+  
+  

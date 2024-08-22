@@ -128,7 +128,7 @@ _(Pic. G channel of an Index Map)_
 
 ### Why DDS is good and PNG is bad
 1. Alpha channel, retaining that explicit Alpha channel in the normal maps is very important for editing, it's not always used for opacity. At least use TGA   
-2. Compression, DDS format supports [Block Compression](https://learn.microsoft.com/en-us/windows/win32/direct3d11/texture-block-compression-in-direct3d-11) and it is _**lossy**_.  
+2. Compression, DDS format supports [Block Compression](https://learn.microsoft.com/en-us/windows/win32/direct3d11/texture-block-compression-in-direct3d-11) and it is _**lossy**_, meaning you lose a bit of quality every time you compress, but only means you shouldn't use it as editing format.  
 The game's *.tex* format is probably some kind of wrapper around DDS.  
 But in short, when you import compressed DDS, textures are actually taking less space.  
 Insane mod filesizes happen because people don't use compression.  

@@ -9,8 +9,22 @@ You normally should leave all the default checkboxes here, and then press OPEN E
 ![ModelImportEditor](https://github.com/user-attachments/assets/c42384a5-17d1-4e2c-99bb-cafab1c976c9)  
 That's where you go through dropdowns and select materials for your mesh groups and attributes for parts.  
 
+### Materials
+
 So let's say for skin group you select Bibo.  
 TexTools provides a selection shortcut for Bibo, but if the material you need isn't on the list you need to select Custom and write it yourselft, e.g. _**/mt_c0201b0001_bibopube.mtrl**_ for Bibo pubes material.
 
 Why we're always selecting midlander material (c0201 or c0101)? Because when the model is used on other races the game understands that it needs to use appropriate race's body material. In short, don't worry about it, just put in midlander materials.  
+[Where your body materials are located >>>](https://github.com/rgd87/XIVGuide/wiki/Exporting-from-TexTools#where-are-my-base-body-models)  
 
+For other mesh groups you select the gear materials from the dropdown.  
+For vanilla gear it's typically MaterialA Female, or male if it's the only one on the list.  
+Some items use shared material for both, so they only have male materials.  
+Gear mods that add their own material usually create a new _b material on the item.  
+
+  
+Again on the material naming with examples:  
+- **/mt_c0201e0161_dwn_a.mtrl** - Female Midlander (c0201) item id 161 (e0161) pants (dwn) _a suffix material
+- **/mt_c0101e0161_top_b.mtrl** - Male Midlander (c0101) item id 231 (e0231) chest (top) _b suffix material
+- **/mt_c0401b0001_bibo.mtrl** - Female Highlander (c0401) body id 1 (b0001) _bibo suffix material
+- **/mt_c1601b0001_b.mtrl** - Female Hrothgar (c1601) body id 1 (b0001) _b suffix material (Gen3)

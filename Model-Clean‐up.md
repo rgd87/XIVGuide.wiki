@@ -12,7 +12,7 @@ And a fix for that is a simple merge. Select All (Hotkey: A) and Merge By Distan
 But don't do that just yet because...
 
 ### 2. Backfaces and Face Normals
-Polygons oftentimes not only split by also overlapping with their backface, usually on belts, ribbons etc. To visualize that go to Viewport Overlays settings and temporarily enable **Face Orientations** checkbox  
+Polygons oftentimes not only split but also overlapping with their backface, usually on belts, ribbons etc. To visualize that go to Viewport Overlays settings and temporarily enable **Face Orientations** checkbox  
 ![FaceOrientations](https://github.com/rgd87/XIVGuide/assets/343331/a20e28ec-b2ed-43ea-acd8-44e88ed549ee)
 
 > A face normal is a theoretical line, perpendicular to the surface of a polygon. In 3D graphics normals are used to determine the orientation of a polygon face. Game engine then can opt not to draw backfaces, it's called backface culling.
@@ -20,11 +20,14 @@ Polygons oftentimes not only split by also overlapping with their backface, usua
 You'll see all polygons change their colors into blue/red/purple-or-pink.  
 **Blue** - Forward facing polygons (relative to the camera)  
 **Red** - Backface  
-**Purple/Pink** - Overlapping polygons, one forward and one backward facing.  
-Unfortunately, in Blender 4.2+ overlapping polygons no longer shown as purple, it was unintentional behavior.  
+**Purple/Pink** - Overlapping polygons, one forward and one backward facing.  Unfortunately, in Blender 4.2+ overlapping polygons are no longer shown as purple, it was unintentional behavior.  
 To flip a polygon, select it and press Alt+N > Flip or (Mesh > Normals > Flip)
 
-Ok why do they even exist? For the record, it's possible to just turn on rendering faces from both sides in material settings in XIV, but game models use these actual overlapping flipped faces instead to paint the underside with a darker color and to have manual control over it, backface culling is a good optimization.  
+If you don't like face orientation mode another option would be to go here and enable Backface Culling. Then you'll be able to see all the problem spots as well as you would in-game.
+![BackfaceCulling](https://github.com/user-attachments/assets/bf81bf6d-f9a6-40d0-b027-d96ef82c9bdd)
+
+
+Ok why do they even exist? For the record, it's possible to just turn on rendering faces from both sides in material settings in XIV, but game models use these actual overlapping flipped faces instead to paint the underside with a darker color and to have manual control over it, backface culling is an optimization technique.  
 So how do they paint it a darker color? Let's see, turn off Face orientations and switch Blender to Vertex Paint mode.  
 ![VertexPaint](https://github.com/rgd87/XIVGuide/assets/343331/0661befb-ff44-48cb-a4f2-423cfd9dc867)  
 _Pic. Backfaces are painted yellow_  

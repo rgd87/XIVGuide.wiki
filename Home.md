@@ -11,7 +11,7 @@ Current Chapters:
 7) [Splitting into Parts](https://github.com/rgd87/XIVGuide/wiki/Splitting-into-Parts) (Optional)
 8) [Shape Keys](https://github.com/rgd87/XIVGuide/wiki/Shape-Keys) (Optional)
 9) [Exporting from Blender](https://github.com/rgd87/XIVGuide/wiki/Exporting-from-Blender)
-10) [Importing into TexTools & Attributes](https://github.com/rgd87/XIVGuide/wiki/Importing-into-TexTools-&-Attributes)
+10) [Importing into TexTools (Materials & Attributes](https://github.com/rgd87/XIVGuide/wiki/Importing-into-TexTools)
 
 
 ## About the Guide

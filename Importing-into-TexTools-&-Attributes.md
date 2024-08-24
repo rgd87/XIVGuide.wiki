@@ -9,7 +9,7 @@ You normally should leave all the default checkboxes here, and then press OPEN E
 ![ModelImportEditor](https://github.com/user-attachments/assets/c42384a5-17d1-4e2c-99bb-cafab1c976c9)  
 That's where you go through dropdowns and select materials for your mesh groups and attributes for parts.  
 
-### Materials
+## Materials
 
 So let's say for skin group you select Bibo.  
 TexTools provides a selection shortcut for Bibo, but if the material you need isn't on the list you need to select Custom and write it yourselft, e.g. _**/mt_c0201b0001_bibopube.mtrl**_ for Bibo pubes material.
@@ -28,3 +28,18 @@ Again on the material naming with examples:
 - **/mt_c0101e0161_top_b.mtrl** - Male Midlander (c0101) item id 231 (e0231) chest (top) _b suffix material
 - **/mt_c0401b0001_bibo.mtrl** - Female Highlander (c0401) body id 1 (b0001) _bibo suffix material
 - **/mt_c1601b0001_b.mtrl** - Female Hrothgar (c1601) body id 1 (b0001) _b suffix material (Gen3)
+
+
+## Attributes
+
+As was explained in the [splitting chapter](https://github.com/rgd87/XIVGuide/wiki/Splitting-into-Parts) the game sometimes needs to hide elbows/wrists/knees/shins.  
+So how does it know which part is what? With attributes.  
+You need to go through the list and make sure every part has correct attributes.  
+Absence of any attributes means the part is always visible.
+
+## Advanced Topics
+
+#### Variant Attributes
+In the shortcut list you'll find Variant A/B/C attributes, these are used when you want to make some parts toggleable.
+
+

@@ -54,7 +54,7 @@ So you finally merged and now there's a bunch of shading issues on the model.
 TLDR what to do:
 1. Clear Custom Split Normals Data  
 ![FixSmoothing](https://github.com/rgd87/XIVGuide/assets/343331/be98c125-5f29-4b82-be96-debce8704b65)
-2. Change Auto Smooth Degree to 120
+2. Change Auto Smooth Degree to 120 (Blender 4.1+ doesn't have this)
 3. Select Edges you want to harden and press Edge > Mark Sharp (Hotkey: Ctrl+E). (Another step where having backup of the original will be useful)
 ![FixSmoothProgress](https://github.com/rgd87/XIVGuide/assets/343331/123bbe1e-4f48-44e8-8785-b6d13cdd4783)
 

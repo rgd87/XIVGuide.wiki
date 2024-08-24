@@ -34,10 +34,18 @@ Again on the material naming with examples:
 
 As was explained in the [splitting chapter](https://github.com/rgd87/XIVGuide/wiki/Splitting-into-Parts) the game sometimes needs to hide elbows/wrists/knees/shins.  
 So how does it know which part is what? With attributes.  
-You need to go through the list and make sure every part has correct attributes.  
-Absence of any attributes means the part is always visible.
+You need to go through the list and make sure every part has corresponding attributes.  
+Absence of any attributes means the part is always visible, which is a good place to start.
 
 ## Advanced Topics
+
+#### Metadata
+All items have some settings associated with them and they're stored in metadata, which you can access by pressing VIEW/EDIT METADATA button.  
+And the most interesting thing there is visibility settings that determine how item interacts with others.  
+For example, if a necklace should be hidden when this chest item is worn, or if boots are long and should hide the knees and shins parts.
+
+#### Variants
+You could think of variants as _**this particular recolor/version on an item**_
 
 #### Variant Attributes
 In the shortcut list you'll find Variant A/B/C attributes, these are used when you want to make some parts toggleable.

@@ -41,6 +41,7 @@ Absence of any attributes means the part is always visible, which is a good plac
 
 #### Metadata
 All items have some settings associated with them and they're stored in metadata, which you can access by pressing VIEW/EDIT METADATA button.  
+#### Visibility
 And the most interesting thing there is visibility settings that determine how item interacts with others.  
 For example, if a necklace should be hidden when this chest item is worn, or if boots are long and should hide the knees and shins parts.
 

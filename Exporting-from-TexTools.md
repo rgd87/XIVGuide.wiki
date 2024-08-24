@@ -139,7 +139,7 @@ Insane mod filesizes happen because people don't use compression.
 _Note: Since Dawntrail you can use **BC7 8bpp Fine (Linear, DX11+)**_
 
 DDS Plug-in for Photoshop: https://gametechdev.github.io/Intel-Texture-Works-Plugin/
-
+TexTools 3.0 also can convert to DDS on import, if you're going this route use TGA for as intermediate format
 
 
   

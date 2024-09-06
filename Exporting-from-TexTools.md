@@ -106,13 +106,13 @@ G - Roughness
 B - Ambient Occlusion  
 
 Ok, but what's in charge of color on gear then?
-**ColorSets** on materials is a table of 16 possible *Paints* that can be applied to an item.
+**ColorSets** on materials is a table of 32 possible *Paints* or 16 pairs of them that can be applied to an item.
 ![ColorSets](https://github.com/user-attachments/assets/3e31a2bb-4ea6-459f-9880-5bdeb4b8f5a8)  
 They also control what gets dyed and how. Dyes in game basically override some of these rows recoloring the gear.
 
 How the game knows which area is what then?  
 From that *_id* or Index map. In the R channel on the index map you'll see areas painted with different shades of grey.
-That's how the game designates the areas that will be associate with certain row
+That's how the game designates the areas that will be associated with certain row
 ```
 #000000 = Row 1
 #AAAAAA = Row 2

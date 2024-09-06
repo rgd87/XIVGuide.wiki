@@ -8,7 +8,8 @@ For modding we'll need TexTools.
 
 #### Textools & Penumbra interoperability
 Originally TexTools modified the game files, but since Dawntrail it's possible to use a penumbra mod as a container for TexTools changes.
-You can skip this for now, but it is important if you'll be doing any actual modding, so here's [how to set it up](https://youtu.be/9nr_PvEJAp0)
+You can skip this for now, but it is important if you'll be doing any actual modding, so here's [how to set it up](https://youtu.be/9nr_PvEJAp0).
+It will allow you to immediately view your changes inside the game.
 
 ### Extracting the game models
 

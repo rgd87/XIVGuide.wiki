@@ -83,7 +83,7 @@ So if you want to edit Roegadyn Female's body textures, you should actually edit
 
 ### Hair
 For each race the hair models are unique, their textures though are most often shared, on shared hairstyles.
-So If you can't find textures on the hair mesh for your race you'll most likely find them on Midlanders.
+So If you can't find textures on the hair mesh for your race you'll find them on Midlanders.
 
 ### About Textures
 XIV uses several sets of texture types for different things like hair, skin and gear.  
@@ -98,8 +98,9 @@ In the game diffuse body color then gets additionally shifted by your char's ski
 
 ### Dawntrail ColorSetting
 
-On gear instead of Diffuse, you'll also find mysterious "Mask" and "ID" textures. But as you can see from the reference, they're literally multiple grayscale maps packed into R/G/B/A channels of an image.  
-For gear _mask is usually just this:  
+On gear instead of Diffuse, you'll also find mysterious "Mask" and "ID" textures. But as you can see from the reference, they're actually multiple 
+different grayscale maps packed into R/G/B/A channels of an image.  
+For gear, _mask is this:  
 
 R - Specular Intensity Multiplier  
 G - Roughness  
@@ -128,20 +129,21 @@ You probably noticed that each numeric row contains a pair of colors, A & B. The
 _(Pic. G channel of an Index Map)_
 
 
-
 ### Why DDS is good and PNG is bad
 1. Alpha channel, retaining that explicit Alpha channel in the normal maps is very important for editing, it's not always used for opacity. At least use TGA   
 2. Compression, DDS format supports [Block Compression](https://learn.microsoft.com/en-us/windows/win32/direct3d11/texture-block-compression-in-direct3d-11) and it is _**lossy**_, so you lose a bit of quality every time you compress, but that only means you shouldn't compress over and over again while editing.  
 The game's *.tex* format is probably some kind of wrapper around DDS.  
-But in short, when you import compressed DDS, textures are actually taking less space.  
+But in short, when you import compressed DDS, textures are actually taking a lot less space, you absolutely should use it.  
 Insane mod filesizes happen because people don't use compression.  
 3. MipMaps([?](https://en.wikipedia.org/wiki/Mipmap)), another feature of DDS and you really need them if you want to avoid horrible aliased look.  
 ![image](https://github.com/user-attachments/assets/bc385d92-377c-4f23-b306-9873de9e0e59)  
 _Note: Since Dawntrail you can use **BC7 8bpp Fine (Linear, DX11+)**_
 
 DDS Plug-in for Photoshop: https://gametechdev.github.io/Intel-Texture-Works-Plugin/  
-TexTools 3.0 also can convert to DDS on import, if you're going this route use TGA for as intermediate format
+TexTools 3.0 also can convert to DDS on import, if you're going this route use TGA for as intermediate format.
 
-
+And I want to reiterate **again**, that if you'll be touching textures in almost any capacity you got to be able to work with separate R/G/B channels of an image.
+How to do it in [Krita](https://youtu.be/lWuwegJ-mIQ)
+How to do it in [Photoshop](https://youtu.be/4ME-6OfWmoE)
   
   

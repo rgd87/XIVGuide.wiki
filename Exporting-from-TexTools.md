@@ -142,8 +142,9 @@ _Note: Since Dawntrail you can use **BC7 8bpp Fine (Linear, DX11+)**_
 DDS Plug-in for Photoshop: https://gametechdev.github.io/Intel-Texture-Works-Plugin/  
 TexTools 3.0 also can convert to DDS on import, if you're going this route use TGA for as intermediate format.
 
-And I want to reiterate **again**, that if you'll be touching textures in almost any capacity you got to be able to work with separate R/G/B channels of an image.
-How to do it in [Krita](https://youtu.be/lWuwegJ-mIQ)
-How to do it in [Photoshop](https://youtu.be/4ME-6OfWmoE)
+#### Image Channels  
+And I want to reiterate **again**, that if you'll be touching textures in almost any capacity you got to be able to work with separate R/G/B channels of an image.  
+How to do it in [Krita](https://youtu.be/lWuwegJ-mIQ)  
+How to do it in [Photoshop](https://youtu.be/4ME-6OfWmoE)  
   
   

@@ -41,7 +41,13 @@ How texturing actually works in-game is explained in the previous chapter.
 
 
 #### About Armature / Bones
+You can think of armatures in Blender as skeletons, and skeletons contain individual bones.
+Note that this skeleton isn't what's going to be used by the game when you'll export it back. 
+BUT you still have to keep objects assigned to it when you export.
+
+Another rule is that your armature should contain all the bones your model will be using.
 TexTools exports only part of the whole in-game skeleton, part that's used by the model.  
+_(There is a setting in TexTools to export full skeletons)_  
 In case of shorts it's only leg bones, so no feet, no upper body.  
 And similarly when you'll be getting this stuff back into the game you have to export it along with the armature object that contains all the used bones.
 95% of the time this isn't a problem, but if, for example, you're trying to put a coat on a earring item, you'll need upper body armature in your project, not earring armature.

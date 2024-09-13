@@ -26,8 +26,9 @@ To start, enable Viewport Shading to show textures
 Usually when you just imported the model there could be some minor issues with how opacity is displayed.  
 ![Paglth'an](https://github.com/rgd87/XIVGuide/assets/343331/09731c35-1291-482f-990b-9bb3f8fc7d88)  
 
-In that case go to Material settings and switch the Blend Mode to *Alpha Hashed* or *Alpha Blend*  
-![AlphaHashed](https://github.com/rgd87/XIVGuide/assets/343331/f7d36099-9b43-4c9e-83ec-534a0e197545)
+In that case go to Material settings and switch the **Render Method** to _Dithered_.  
+In older versions of Blender it was called Blend Mode.  
+![DitheredRenderMethod](https://github.com/user-attachments/assets/0ea39c15-e024-474b-9e9c-b385d2516165)
 
 
 

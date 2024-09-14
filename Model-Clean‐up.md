@@ -35,7 +35,7 @@ _Pic. Backfaces are painted yellow_
 
 Things that are vertex painted yellow will appear darker in-game.  
 Why? I'm not 100% on this but VertexColor1 translates to  
-R - AO Multiplier  
+R - Ambient Occlusion Multiplier  
 G - Roughness/Gloss multiplier  
 B - Specular Multiplier  
 So when it's yellow the mask is #FFFF00, making specular intensity black or zero

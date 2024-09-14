@@ -40,10 +40,11 @@ And with crotch area being so tight you may want to test how it handles the legs
 For that you can select the armature, go to Pose Mode, spread the legs and then return to Weight Painting Mode to fix any possible issues.  
 
 ### General Tips
-1. **You don't always have to it.** With weights being such a pain, the less you have to mess with them the better.  
+1. **What isn't there can't clip.** Delete parts of the body that are heavily obscured by the clothing. (But make backups first)
+2. **You don't always have to it.** With weights being such a pain, the less you have to mess with them the better.  
 For example if you're upscaling an item and it doesn't have any visible skin elements (pants etc.), it's best to just leave the vanilla weights alone.
-2. **Clothing bones** usually control stuff like shoulder pads and they aren't skin tight. It's better to cut these parts out of your objects before transferring to preserve the stock weights. You can later join them back together.
-3. **Custom Gradient** in blender settings.  
+3. **Clothing bones** usually control stuff like shoulder pads and they aren't skin tight. It's better to cut these parts out of your objects before transferring to preserve the stock weights. You can later join them back together.
+4. **Custom Gradient** in blender settings.  
 You change how weights are displayed and a useful trick is setting a custom gradient in _Edit > Preferences > Editing > Weight Paint_  
 ![WeightCustomGradient](https://github.com/rgd87/XIVGuide/assets/343331/35f385f5-c096-4bd6-8a52-258cc72aede9)  
 With this scheme:  
@@ -52,6 +53,6 @@ With this scheme:
 `Pos 0.999` - End of the gradient, e.g. White  
 `Pos 1.000` - Again a separte color when the influence is at 100%, e.g. Red  
 Another official way of doing it is by setting Zero Weights to Active, but I like gradient method more
-4. **Weight Contours**, turn them on to better see the falloff patterns.  
+5. **Weight Contours**, turn them on to better see the falloff patterns.  
 ![WeightContours](https://github.com/rgd87/XIVGuide/assets/343331/5d80bb3e-0fed-481b-8366-d2179a2f6e5d)
 

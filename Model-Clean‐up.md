@@ -17,7 +17,7 @@ In the Object mode, select all the objects of your different body parts and pres
 ![JoiningObjects](https://github.com/user-attachments/assets/29088676-a029-4fba-8f14-9559596bf483)  
 Now the different meshes are combined into one object, but they still have seams between them and aren't continuous.  
 Again we'll fix it with merging a bit later.  
-_(This step isn't strictly necessary, but the idea is make sure connected parts of the mesh are actually connected, because in the refitting step we wouldn't want any unwanted holes opening up)_
+_(This step isn't strictly necessary, but the idea is make sure connected parts of the mesh are actually connected, because in the refitting step we wouldn't want any unwanted holes opening up when we stretch the mesh)_
 
 ### 3. Backfaces and Face Normals
 Polygons oftentimes not only split but also overlapping with their backface, usually on belts, ribbons etc. To visualize that go to Viewport Overlays settings and temporarily enable **Face Orientations** checkbox  

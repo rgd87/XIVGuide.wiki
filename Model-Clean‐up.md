@@ -11,7 +11,15 @@ And a fix for that is a simple merge. Select All (Hotkey: A) and Merge By Distan
 
 But don't do that just yet because...
 
-### 2. Backfaces and Face Normals
+### 2. Joining the parts
+For the same reasons we're cleaning up random polygon islands we also need to join different parts of the mesh.
+In the Object mode, select all the objects of your different body parts and press _Object > Join_  
+![JoiningObjects](https://github.com/user-attachments/assets/29088676-a029-4fba-8f14-9559596bf483)  
+Now the different meshes are combined into one object, but they still have seams between them and aren't continuous.  
+Again we'll fix it with merging a bit later.  
+_(This step isn't strictly necessary, but the idea is make sure connected parts of the mesh are actually connected, because in the refitting step we wouldn't want any unwanted holes opening up)_
+
+### 3. Backfaces and Face Normals
 Polygons oftentimes not only split but also overlapping with their backface, usually on belts, ribbons etc. To visualize that go to Viewport Overlays settings and temporarily enable **Face Orientations** checkbox  
 ![FaceOrientations](https://github.com/rgd87/XIVGuide/assets/343331/a20e28ec-b2ed-43ea-acd8-44e88ed549ee)
 
@@ -47,7 +55,7 @@ Or you could just fix any merge issues (flip stray polys, paint everything back 
 
 Ok, now that we dealt with backfaces we can finally **MERGE**
 
-### 3. Hard Edges and Vertex Normals
+### 4. Hard Edges and Vertex Normals
 So you finally merged and now there's a bunch of shading issues on the model.
 
 ![ShadingIssues](https://github.com/rgd87/XIVGuide/assets/343331/200f2e8b-22a4-4bc5-8bab-7515804f1f33)
@@ -72,7 +80,7 @@ At least that's a way of dealing with it for gear.
 When it comes to body parts it'll be very important to retain those original vertex normals at the seams or sharp transition between parts will be noticeable in-game.  
 ![VisibleSeam](https://github.com/rgd87/XIVGuide/assets/343331/aac91e78-7c1b-4cec-be08-d6730bee1a07)
 
-### 4. Quadrangulation (Optional)
+### 5. Quadrangulation (Optional)
 In 3D there two types of polygons used mainly, quads and tris. Quads are preferred because they're easier to work with, deform better and can be predictably subdivided.  
 Our models imported from the game are in triangles, and even for our purposes sometimes it's advantageous if the model is in quads for a couple of reason.
 1. It's just easier to add edge loops in places where you need more geometry.
@@ -87,7 +95,7 @@ Unfortunately there only the bad way and the painful way.
 **Bad way:** Select a bunch of faces and run Face > Tris to Quads (Hotkey: `Alt+J`).  
 Be careful though, this method can do more harm than good by ruining the edge flow when it guesses incorrectly.
 
-### 5. Increasing the polygon count (Optional)
+### 6. Increasing the polygon count (Optional)
 Vanilla models are quite low poly, and chances are you'll need more polygons to keep your round forms round.
 There're several tools to help with that:
  - Loop Cut (Hotkey: `Ctrl+R`) - Subdividing poly loops

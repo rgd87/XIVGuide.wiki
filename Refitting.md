@@ -21,7 +21,12 @@ Default strength of smooth brush is pretty high for our purposes, so directly se
 ![BlenderSmoothStrength](https://github.com/rgd87/XIVGuide/assets/343331/a7109624-0338-4386-b27a-aa468fd19141)  
 And as explained in the clean-up chapter be very careful smoothing over triangulated mesh.
 
-4) #### Masking
+4) #### Symmetry
+Symmetry works great in sculpt mode, use it.  
+![BlenderSymmetry](https://github.com/user-attachments/assets/a495b128-d674-4621-b7b7-23b4420c472a)  
+Unlike the EDIT mode where the smallest deviations from symmetrical positions can lead to broken results, in sculpt mode symmetry works by simply applying brush from both sides
+
+5) #### Masking
 Often you'll need to protect some parts from unwanted modifications, like the seam edges.  
 For that use one of the Masking brushes like **_Lasso Mask_** (Hotkey: `Spacebar > Ctrl+2`).  
 Also there's Topological Auto Masking.  

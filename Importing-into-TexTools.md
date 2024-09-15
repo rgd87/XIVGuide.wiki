@@ -1,5 +1,7 @@
 # 10. Importing into TexTools
 ---
+Now would be a good time to setup [penumbra integration in textools](https://github.com/rgd87/XIVGuide/wiki/Penumbra-Integration-in-TexTools).  
+
 
 Select the race/gender for the model you want to replace, press LOAD and select your exported FBX.  
 You'll see this dialog  

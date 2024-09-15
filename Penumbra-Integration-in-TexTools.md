@@ -16,5 +16,8 @@ Don't forget to enable it and give a high prio.
 Every time you'll change something inside TexTools now, you will see the changes appear in game after a redraw.
 
 And this is a "dumb" mod, it has no options to select, it merely stores all your changes to game files inside of this mod.
+"Transaction" is like a file system layer on top of client's game files, so we wouldn't touch them.
+At any moment you can wipe this mod and make a new one. You should think of it as a scratchpad or staging area.
+
 
 More in-depth explanation: https://youtu.be/9nr_PvEJAp0

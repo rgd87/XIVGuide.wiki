@@ -17,3 +17,4 @@ Every time you'll change something inside TexTools now, you will see the changes
 
 And this is a "dumb" mod, it has no options to select, it merely stores all your changes to game files inside of this mod.
 
+More in-depth explanation: https://youtu.be/9nr_PvEJAp0

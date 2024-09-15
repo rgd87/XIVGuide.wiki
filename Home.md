@@ -11,7 +11,7 @@ Current Chapters:
 7) [Splitting into Parts](https://github.com/rgd87/XIVGuide/wiki/Splitting-into-Parts) (Optional)
 8) [Shape Keys](https://github.com/rgd87/XIVGuide/wiki/Shape-Keys) (Optional)
 9) [Exporting from Blender](https://github.com/rgd87/XIVGuide/wiki/Exporting-from-Blender)
-10) [Importing into TexTools (Materials & Attributes)](https://github.com/rgd87/XIVGuide/wiki/Importing-into-TexTools)
+10) [Importing into TexTools (Materials & Attributes)](https://github.com/rgd87/XIVGuide/wiki/Importing-into-TexTools)  
 Affix A) [Penumbra integration in TexTools](https://github.com/rgd87/XIVGuide/wiki/Penumbra-Integration-in-TexTools)
 
 

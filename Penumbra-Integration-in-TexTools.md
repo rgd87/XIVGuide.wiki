@@ -10,7 +10,7 @@ I'll just quickly explain what you need to do to use a penumbra mod as container
 ![image](https://github.com/user-attachments/assets/53d8a865-7d01-471a-b895-126fe56b02f2)  
 
 3. Click **Attach to Penumbra** and select ```<Penumbra Mod Folder on Your PC>/<Your Newly Created Mod Folder>```, e.g. `D:\PenumbraMods\111_TexToolsStage`
-4. Done, now the Transation Status should go green whatever you install into TexTools will be stored inside that mod.  
+4. Done, now the Transaction Status should go green and whatever you install into TexTools will be stored inside that mod.  
 Don't forget to enable it and give a high prio.
 
 Every time you'll change something inside TexTools now, you will see the changes appear in game after a redraw.

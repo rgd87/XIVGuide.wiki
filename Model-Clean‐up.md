@@ -33,8 +33,8 @@ To flip a polygon, select it and press Alt+N > Flip or (Mesh > Normals > Flip)
 
 Very unfortunately, **in Blender 4.2+ overlapping polygons are no longer shown as purple**, it was unintentional behavior.  
 So another option would be to go here and enable Backface Culling in the viewport. Then you'll be able to see all the problem spots as well as you would in-game.  
-![BackfaceCulling](https://github.com/user-attachments/assets/bf81bf6d-f9a6-40d0-b027-d96ef82c9bdd)
-
+![BackfaceCulling](https://github.com/user-attachments/assets/bf81bf6d-f9a6-40d0-b027-d96ef82c9bdd)  
+I actually use Blender 4.1 when doing upscales just for the sake of this feature.  
 
 Ok why do they even exist? For the record, it's possible to just turn on rendering faces from both sides in material settings in XIV, but game models use these actual overlapping flipped faces instead to paint the underside with a darker color and to have manual control over it, backface culling is an optimization technique.  
 So how do they paint it a darker color? Let's see, turn off Face orientations and switch Blender to Vertex Paint mode.  

@@ -31,7 +31,7 @@ You'll see all polygons change their colors into blue/red/purple-or-pink.
 **Purple/Pink** - Overlapping polygons, one forward and one backward facing.  
 To flip a polygon, select it and press Alt+N > Flip or (Mesh > Normals > Flip)  
 
-Very unfortunately, **in Blender 4.2+ overlapping polygons are no longer shown as purple**, it was unintentional behavior.  
+**In Blender 4.2 and 4.3 was a bit busted.**, but with 4.4. it works well again. except there's no blue now.  
 So another option would be to go here and enable Backface Culling in the viewport. Then you'll be able to see all the problem spots as well as you would in-game.  
 ![BackfaceCulling](https://github.com/user-attachments/assets/bf81bf6d-f9a6-40d0-b027-d96ef82c9bdd)  
 I actually use Blender 4.1 when doing upscales just for the sake of this feature.  

@@ -3,7 +3,7 @@
 
 I'll just quickly explain what you need to do to use a penumbra mod as container for all your TexTools changes.
 
-1. In game, create a new empty Penumbra mod, name it something like noticable, like _**111_TexToolsStage**_  
+1. In game, create a new empty Penumbra mod, name it something noticable, like _**111_TexToolsStage**_  
 ![NewPenumbraMod](https://github.com/user-attachments/assets/c526146e-313a-4c29-899e-75c5feb2921c)  
 
 2. In TexTools open up Transaction Manager on the top right  

@@ -57,7 +57,5 @@ And there's also a bunch of checkboxes at the bottom.
 During attribute selection in the shortcut list you'll find Variant A/B/C attributes, which are like custom attributes and correspond to these checkboxes.  
 ![image](https://github.com/user-attachments/assets/21026c73-d9e8-47de-9494-6c30c7d77bd1)
 
-As you can see they actually go all the up to J, you just need to put them in by hand instead of selecting from the list.  
+As you can see they actually go all the way up to J, you just need to put them in by hand instead of selecting from the list.  
 And they allow to make some parts toggleable from the modpack settings. This is only supported by PMP modpacks, but you can setup an IMC Options Group which will control which parts are visible or not.
-
-

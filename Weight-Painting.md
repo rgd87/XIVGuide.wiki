@@ -25,6 +25,15 @@ Source Layers Selection: **By Name**
 ![VertexMapping](https://github.com/rgd87/XIVGuide/assets/343331/8357f388-4505-41d8-a17c-3e1f4148c627)  
 And done, now your destination object should have all the weights projected from source
 
+### Normalization
+It's important to understand that all skeletal influences for a given vertex should in the end sum up to 1. If they don't, they'll be scaled up or down on import while keeping the relative balance between groups the same, it's called normalization.  
+_Side Note: Note that this is ONLY for skeletal bone groups, you can have any amount of different vertex group of other purposes, they do not count to that sum.
+When TexTools says  
+`> [WARN] Group: 2 Part: 1 :: 5 Vertices had major corrections made to their weight data.`  
+that's what it actually means, that it had to normalize 5 vertices.  
+So typically you want to get ahead of that process yourself, and to trigger it manually in blender you can use *Weights > Normalize All*.
+
+
 ### Fixing potential issues
 For the most part transferring works surprisingly well, but two common problem areas are crotch and breasts.
 For clothes that just loosely hang between breasts you wanna blur the center line, so influences from both breasts would overlap a little, smoothing the transition.  
@@ -38,6 +47,8 @@ By the way, to simulate breast slider in blender scale the breast bones to
 
 And with crotch area being so tight you may want to test how it handles the legs spreading apart.
 For that you can select the armature, go to Pose Mode, spread the legs and then return to Weight Painting Mode to fix any possible issues.  
+
+
 
 ### General Tips
 1. **What isn't there can't clip.** Delete parts of the body that are heavily obscured by the clothing. (But make backups first)

@@ -38,3 +38,12 @@ I'll explain this method in more detail
    And `.pmp` is just a zipped up version of your mod directory.  
    <img width="794" height="259" alt="image" src="https://github.com/user-attachments/assets/187c1b37-2b2c-4721-bf18-6d4f58fb11b8" />
 
+
+### IMC Groups
+If you've setup any [attributes](https://github.com/rgd87/XIVGuide/wiki/Importing-into-TexTools#variants) in your model you probably want to make them toggleable in any order by an IMC group. These require you to specify a an item type, ID and its variant number to create (but they can work across all variants). To get those look at the file name, in `c0201e0107_dwn.mdl` the item ID would be 107, and for exact variant look it up in Variant List in TexTools.  
+<img width="492" height="332" alt="image" src="https://github.com/user-attachments/assets/0c840b15-cdf8-40fd-97dd-a595588a531d" />
+
+Then just assign checkboxes for each attribute.  
+<img width="579" height="621" alt="image" src="https://github.com/user-attachments/assets/733d45dd-b29f-448e-9d78-bf7ccd7e46c4" />
+
+

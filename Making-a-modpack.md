@@ -1,14 +1,14 @@
 When it comes to packing you have two way of doing it: TexTools and Penumbra.
 
 ## TexTools
-TexTools would be easier when you're very new to it.
+TexTools would be easier when you're very new to it.  
 In TexTools you go `Mods > Create Modpack > Advanced` and it's pretty self-explanatory from there, you create an option group and add files for each option.  
 <img width="510" height="317" alt="image" src="https://github.com/user-attachments/assets/449fbfa2-6d81-4369-ab97-d6712dd7a053" />   
 If you don't want any actual choices, just create a single choice group.
 
 
 The downsides of this method is that your modpack will be growing over time, and every time you'll want to make changes you'll need to load the previous version into memory, search and re-add updated files, it all takes time.  
-And another thing is that TexTools makes a very verbose nested folder structure mimicking the game file tree, which isn't easily human readable.
+And another thing is that TexTools makes a very verbose nested folder structure mimicking the game file tree, which isn't easily human readable.  
 So saving directly into a penumbra mod directory could be preferrable.
 
 ## Penumbra

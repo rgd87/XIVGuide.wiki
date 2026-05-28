@@ -12,7 +12,8 @@ Current Chapters:
 8) [Shape Keys](https://github.com/rgd87/XIVGuide/wiki/Shape-Keys) (Optional)
 9) [Exporting from Blender](https://github.com/rgd87/XIVGuide/wiki/Exporting-from-Blender)
 10) [Importing into TexTools (Materials & Attributes)](https://github.com/rgd87/XIVGuide/wiki/Importing-into-TexTools)  
-11) A. [Penumbra integration in TexTools](https://github.com/rgd87/XIVGuide/wiki/Penumbra-Integration-in-TexTools)
+11) [Making a modpack](https://github.com/rgd87/XIVGuide/wiki/Making-a-modpack)
+12) A. [Penumbra integration in TexTools](https://github.com/rgd87/XIVGuide/wiki/Penumbra-Integration-in-TexTools)
 
 
 ## About the Guide

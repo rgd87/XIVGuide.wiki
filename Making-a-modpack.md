@@ -34,3 +34,7 @@ I'll explain this method in more detail
    <img width="1296" height="255" alt="image" src="https://github.com/user-attachments/assets/3b3ad3d1-ec7d-4b05-b135-45206a282915" />
 8. Done, now in similar fashion add your textures, materials or even metadata changes for your options.  
    You can use single choice option groups purely for organization purposes, they'll be hidden from the users.
+9. Export your mod as `.pmp` by hitting the **Export Mod** button, it'll make a TestMod.pmp in your penumbra directory.  
+   And `.pmp` is just a zipped up version of your mod directory.  
+   <img width="794" height="259" alt="image" src="https://github.com/user-attachments/assets/187c1b37-2b2c-4721-bf18-6d4f58fb11b8" />
+
